@@ -1,0 +1,19 @@
+{
+    "name": "VlitzExample.Editor",
+    "rootNamespace": "VlitzExample.EditorTools",
+    "references": [
+        "VlitzExample.Backend",
+        "Vlitz.Sdk"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

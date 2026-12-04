@@ -1,0 +1,48 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Never ignore Asset meta data
+!/[Aa]ssets/**/*.meta
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# Local, machine-specific config (keep real environment ids out of source control)
+Assets/Vlitz/VlitzConfig.local.asset
+Assets/Vlitz/VlitzConfig.local.asset.meta
+
+.DS_Store
+
+# Tally's replay worker builds with dotnet, outside Unity: keep its project, not its output.
+!tools/tally-worker/TallyWorker.csproj
+tools/tally-worker/bin/

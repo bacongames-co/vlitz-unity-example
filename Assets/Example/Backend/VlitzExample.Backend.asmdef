@@ -1,0 +1,17 @@
+{
+    "name": "VlitzExample.Backend",
+    "rootNamespace": "VlitzExample.Backend",
+    "references": [
+        "VlitzExample.Game",
+        "Vlitz.Sdk"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
